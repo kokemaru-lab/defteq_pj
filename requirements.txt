@@ -1,0 +1,15 @@
+# Basic
+numpy
+pandas
+matplotlib
+yfinance
+yaml
+
+# Test framework
+pytest
+
+# Type Check Tools
+mypy
+black
+flake8
+isort
